@@ -1,81 +1,45 @@
-<h1 align="center">Hi 👋, I'm DO XUAN HAU</h1>
-<h3 align="center">Software Engineer • Cyber Security • Linux Enthusiast</h3>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=doxuanhau&label=Profile%20views&color=0e75b6&style=flat" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="XUAN HAU, Software Engineer, Cyber Security, Linux Enthusiast"></picture>
 </p>
 
 <p align="center">
-  📫 Contact: <b>doxuanhau08022003@gmail.com</b>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me: practising LeetCode problems in Java (Dec 2026); built a livestream web server with Spring Boot (Dec 2025); worked on Selenium testing in Java (Nov 2025); built a jewelry app, front end and back end (Aug 2025)"></picture>
 </p>
 
-
-## 🌐 Socials
 <p align="center">
-  <a href="https://www.instagram.com/xuanhau_">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white" height="25"/>
-  </a>
-  <a href="https://www.linkedin.com/in/doxuanhau">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" height="25"/>
-  </a>
-  <a href="https://www.facebook.com/xuan.hau.997065">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?logo=facebook&logoColor=white" height="25"/>
-  </a>
-  <a href="https://www.youtube.com/@xuanhau_7">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white" height="25"/>
-  </a>
-  <a href="https://www.tiktok.com/@xuanhau_7">
-    <img src="https://img.shields.io/badge/TikTok-000000?logo=tiktok&logoColor=white" height="25"/>
-  </a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: JavaScript, TypeScript, Java, C#, Python, React, Next.js, Node.js, Spring, .NET, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, Linux"></picture>
 </p>
 
-
-## 💻 Tech Stack
 <p align="center">
-  <!-- Core -->
-  <img src="https://skillicons.dev/icons?i=js,ts,java,cs,python" />
-  <br/>
-  <!-- Frontend -->
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,angular,html,css,tailwind,sass" />
-  <br/>
-  <!-- Backend & DB -->
-  <img src="https://skillicons.dev/icons?i=nodejs,spring,dotnet,mysql,postgres,mongodb,sqlite,redis" />
-  <br/>
-  <!-- DevOps -->
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,git,linux,bash" />
-  <br/>
-  <!-- AI/ML -->
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 420 commits, 24 PRs, 9 issues, 5 stars, 12 repos"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Java 55.0%, JavaScript 25.0%, TypeScript 12.0%, CSS 8.0%"></picture>
 </p>
 
-
-## 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DOXUANHAU&show_icons=true&theme=dracula" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DOXUANHAU&theme=dracula" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=DOXUANHAU&layout=compact&theme=dracula" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="1178 contributions in the last year, current streak 1 days, longest streak 13 days"></picture>
 </p>
 
-
-## 🏆 GitHub Trophies
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=DOXUANHAU&theme=dracula&no-frame=false&margin-w=8&margin-h=8" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
 </p>
 
-## ✍️ Cyber Quote
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+  <a href="https://github.com/DOXUANHAU/leet-code-practice"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-leet-code-practice-dark.svg"><img src="profile/cards/project-leet-code-practice-light.svg" width="49%" alt="leet-code-practice: My solutions to LeetCode practice problems."></picture></a>
+  <a href="https://github.com/DOXUANHAU/livestream-web-server"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-livestream-web-server-dark.svg"><img src="profile/cards/project-livestream-web-server-light.svg" width="49%" alt="livestream-web-server: A livestream web server built with Spring Boot."></picture></a>
 </p>
 
-
-## ☕ Support Me
 <p align="center">
-  <a href="https://www.buymeacoffee.com/doxuanhau02">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50"/>
-  </a>
-  <a href="http://ko-fi.com/doxuanhau">
-    <img src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50"/>
-  </a>
+  <a href="https://github.com/DOXUANHAU/jewelry-be"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-jewelry-be-dark.svg"><img src="profile/cards/project-jewelry-be-light.svg" width="49%" alt="jewelry-be: Back end of a jewelry application."></picture></a>
+  <a href="https://github.com/DOXUANHAU/jewelry-fe"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-jewelry-fe-dark.svg"><img src="profile/cards/project-jewelry-fe-light.svg" width="49%" alt="jewelry-fe: Front end of a jewelry application."></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://www.instagram.com/xuanhau_"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><img src="profile/cards/link-instagram-light.svg" width="23%" alt="Instagram"></picture></a>
+  <a href="https://github.com/DOXUANHAU"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="23%" alt="GitHub"></picture></a>
+  <a href="https://www.linkedin.com/in/doxuanhau"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" width="23%" alt="LinkedIn"></picture></a>
+  <a href="mailto:doxuanhau08022003@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img src="profile/cards/link-email-light.svg" width="23%" alt="Email"></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main: Everything up-to-date"></picture>
 </p>

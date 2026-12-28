@@ -1,0 +1,31 @@
+{
+  "username": "DOXUANHAU",
+  "name": "XUAN HAU",
+  "role": "Software Engineer, Cyber Security, Linux Enthusiast",
+  "location": "",
+  "photo": "profile/photo.png",
+  "about": [
+    { "message": "practising LeetCode problems in Java", "date": "Dec 2026" },
+    { "message": "built a livestream web server with Spring Boot", "date": "Dec 2025" },
+    { "message": "worked on Selenium testing in Java", "date": "Nov 2025" },
+    { "message": "built a jewelry app, front end and back end", "date": "Aug 2025" }
+  ],
+  "stack": [
+    ["JavaScript","javascript"],["TypeScript","typescript"],["Java","openjdk"],["C#","csharp"],
+    ["Python","python"],["React","react"],["Next.js","nextdotjs"],["Node.js","nodedotjs"],
+    ["Spring","spring"],[".NET","dotnet"],["PostgreSQL","postgresql"],["MongoDB","mongodb"],
+    ["Redis","redis"],["Docker","docker"],["Kubernetes","kubernetes"],["Linux","linux"]
+  ],
+  "projects": [
+    { "name": "leet-code-practice", "url": "https://github.com/DOXUANHAU/leet-code-practice", "description": "My solutions to LeetCode practice problems.", "language": "Java", "tags": ["algorithms","practice"] },
+    { "name": "livestream-web-server", "url": "https://github.com/DOXUANHAU/livestream-web-server", "description": "A livestream web server built with Spring Boot.", "language": "Java", "tags": ["spring-boot","streaming"] },
+    { "name": "jewelry-be", "url": "https://github.com/DOXUANHAU/jewelry-be", "description": "Back end of a jewelry application.", "language": "Java", "tags": ["backend"] },
+    { "name": "jewelry-fe", "url": "https://github.com/DOXUANHAU/jewelry-fe", "description": "Front end of a jewelry application.", "language": "JavaScript", "tags": ["frontend"] }
+  ],
+  "links": [
+    { "name": "Instagram", "url": "https://www.instagram.com/xuanhau_", "icon": "instagram" },
+    { "name": "GitHub", "url": "https://github.com/DOXUANHAU", "icon": "github" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/doxuanhau", "icon": "linkedin" },
+    { "name": "Email", "url": "mailto:doxuanhau08022003@gmail.com", "icon": "mail" }
+  ]
+}
